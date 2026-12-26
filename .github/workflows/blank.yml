@@ -34,7 +34,7 @@ jobs:
         run: echo Hello, demo!
 
       - name: Configure AWS Credentials via OIDC
-        uses: aws-actions/configure-aws-credentials@v6.3.3
+        uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: arn:aws:iam::661660718310:role/idm-gha-role
           aws-region: ap-southeast-2
